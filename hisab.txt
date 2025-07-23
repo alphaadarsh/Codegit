@@ -8,3 +8,11 @@ initialize karna hai first process
 ->you can check konsi files kis stage par hai -> git staus -s 
 
 ->you can chcek how many chceck points are there -> 1: git log 2:git log  -- oneline 3: git log --oneline -- graph
+
+git status sirf unkja status batata hai bataayega jo files committed hai yaa fir commit hone wali kai baad chenge ki gyi 
+
+git status bata hai file kai chenge kai baare mai 
+and state kai baare mai , before commit and after commit 
+
+git log bataayega saare commit history and
+git status batata hai commit kai pahle or baad ki staged files 
